@@ -1,0 +1,13 @@
+{
+  "target": "@example_group",
+  "users": [
+    "@example_user_1",
+    "@example_user_2"
+  ],
+  "settings": {
+    "threads": 2,
+    "max_users_per_account": 25,
+    "delay_from_sec": 15,
+    "delay_to_sec": 35
+  }
+}
